@@ -1,0 +1,41 @@
+{
+  "name": "timefi-protocol",
+  "version": "1.0.2",
+  "description": "Protocol configuration and helpers for the TimeFi ecosystem.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "stacks",
+    "bitcoin",
+    "clarity",
+    "defi",
+    "time-lock",
+    "protocol"
+  ],
+  "author": "AdekunleBamz",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AK-Bit-Lab/timefi-protocol-package.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AK-Bit-Lab/timefi-protocol-package/issues"
+  },
+  "homepage": "https://github.com/AK-Bit-Lab/timefi-protocol-package#readme",
+  "publishConfig": {
+    "access": "public"
+  }
+}
